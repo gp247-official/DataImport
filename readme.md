@@ -1,6 +1,6 @@
 > 🌐 **Language:** [🇻🇳 Tiếng Việt](./readme_vi.md) · 🇬🇧 English (current) · [🇯🇵 日本語](./readme_ja.md)
 
-# Data Import — Move your data from another system to GP247 / S-Cart
+# Data Import — Move your data from another system to S-Cart
 
 ## Introduction
 **Data Import** is a **free** plugin that moves **categories, brands, suppliers, products, customers and order history** from another
@@ -89,7 +89,7 @@ This section walks through the eight steps of a run on the **Data Import** scree
    source name** for every file from the same shop: it is how a later import recognises records imported before (update instead of create).
 2. **Preview** — the first 20 lines of the file. If letters look broken, choose another character set (UTF-8, CP932 / Shift_JIS, EUC-JP,
    Windows-1258, Windows-1252, ISO-8859-1) or another column separator (`,` `;` tab) and press **Read again**.
-3. **Column mapping** — choose the GP247 field of each column, or choose a **ready-made mapping** (WooCommerce, Shopify, Magento). A
+3. **Column mapping** — choose the S-Cart field of each column, or choose a **ready-made mapping** (WooCommerce, Shopify, Magento). A
    column named like a GP247 field is mapped by itself.
 4. **Order statuses** (orders only) — the screen lists every status value of the file with the number of orders that have it; map each
    value to a status the shop already has.
@@ -161,7 +161,7 @@ The ready-made mappings already match each platform's export; this section lists
 | **WooCommerce** | Products: *Products → Export* | The mapping **does not map the `Categories` column** (WooCommerce writes categories as "Parent > Child" names): import the categories first with their own file, then add a `categories` column to the product file. WooCommerce has no built-in order CSV — map the columns of your export tool; the order status mapping is ready. |
 | **Shopify** | Products: *Products → Export*; customers: *Customers → Export*; orders: *Orders → Export* | The order file **has no amount received**, so a paid order is written as **unpaid, with a warning**. To keep the payment, add a `received` column before importing. Extra variant / image lines of the same Handle are reported as duplicate keys. |
 | **Magento** | *System → Data Transfer → Export*: "Products", "Customers Main File" | Images are file paths on the Magento server and are not mapped. Magento password hashes cannot be used — customers reset their password. The order grid export has no product lines. |
-| **GP247 / S-Cart** (Data Export plugin) | *System → Data export*, encoding **UTF-8** | Columns match with no mapping. Import in the order categories → brands → suppliers → products → customers → orders, and pick the order statuses on the mapping step. A leading `'` that protects a cell against formulas is removed on import. Do not import an orders file back into the site it came from (the orders would be created twice). |
+| **S-Cart** (Data Export plugin) | *System → Data export*, encoding **UTF-8** | Columns match with no mapping. Import in the order categories → brands → suppliers → products → customers → orders, and pick the order statuses on the mapping step. A leading `'` that protects a cell against formulas is removed on import. Do not import an orders file back into the site it came from (the orders would be created twice). |
 
 ## Keep your search ranking
 Search engines know your products by their **old address** and show the **SEO title and description** written on the old shop. Data Import carries both over for products, categories and brands, so the move does not cost you visitors.

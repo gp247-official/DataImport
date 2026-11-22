@@ -1,6 +1,6 @@
 > 🌐 **Ngôn ngữ:** 🇻🇳 Tiếng Việt (hiện tại) · [🇬🇧 English](./readme.md) · [🇯🇵 日本語](./readme_ja.md)
 
-# Data Import — Chuyển dữ liệu từ hệ thống khác sang GP247 / S-Cart
+# Data Import — Chuyển dữ liệu từ hệ thống khác sang S-Cart
 
 ## Giới thiệu
 **Data Import** là plugin **miễn phí** giúp chuyển **danh mục, thương hiệu, nhà cung cấp, sản phẩm, khách hàng và lịch sử đơn hàng**
@@ -89,7 +89,7 @@ Mục này đi qua tám bước của một đợt nhập trên màn **Nhập d�
    file từ cùng một cửa hàng: nhờ tên này, lần nhập sau nhận ra bản ghi đã nhập trước (sửa thay vì thêm mới).
 2. **Xem trước** — hiện 20 dòng đầu của file. Chữ bị vỡ thì chọn bảng mã khác (UTF-8, CP932 / Shift_JIS, EUC-JP, Windows-1258,
    Windows-1252, ISO-8859-1) hoặc dấu ngăn cột khác (`,` `;` tab) rồi bấm **Đọc lại**.
-3. **Ghép cột** — chọn trường GP247 cho từng cột, hoặc chọn **mẫu ghép sẵn** (WooCommerce, Shopify, Magento). Cột có tên trùng tên
+3. **Ghép cột** — chọn trường S-Cart cho từng cột, hoặc chọn **mẫu ghép sẵn** (WooCommerce, Shopify, Magento). Cột có tên trùng tên
    trường GP247 tự được ghép.
 4. **Ánh xạ trạng thái** (chỉ đơn hàng) — màn liệt kê mỗi giá trị trạng thái trong file kèm số đơn có giá trị đó; gán từng giá trị với
    một trạng thái có sẵn của GP247.
@@ -160,7 +160,7 @@ Mẫu ghép sẵn đã khớp với file xuất của từng nền tảng; mục
 | **WooCommerce** | Sản phẩm: *Products → Export* | Mẫu **không ghép cột `Categories`** (WooCommerce ghi danh mục dạng tên "Cha > Con"): nhập danh mục trước bằng file riêng, rồi thêm cột `categories` cho file sản phẩm. WooCommerce không có file CSV đơn hàng sẵn — ghép cột theo công cụ xuất bạn dùng; ánh xạ trạng thái đơn đã có sẵn. |
 | **Shopify** | Sản phẩm: *Products → Export*; khách: *Customers → Export*; đơn: *Orders → Export* | File đơn **không có số tiền đã thu**, nên đơn đã thanh toán được ghi là **chưa thanh toán kèm cảnh báo**. Muốn giữ thanh toán, thêm cột `received` trước khi nhập. Dòng biến thể / ảnh thêm của cùng Handle bị báo trùng khoá. |
 | **Magento** | *System → Data Transfer → Export*: "Products", "Customers Main File" | Ảnh là đường dẫn file trên máy chủ Magento nên không được ghép. Mã băm mật khẩu của Magento không dùng được — khách đặt lại mật khẩu. File xuất từ lưới đơn hàng không có dòng sản phẩm. |
-| **GP247 / S-Cart** (plugin Xuất dữ liệu) | *Hệ thống → Xuất dữ liệu*, bảng mã **UTF-8** | Cột tự khớp, không cần ghép. Nhập theo thứ tự danh mục → thương hiệu → nhà cung cấp → sản phẩm → khách → đơn, và chọn trạng thái đơn ở bước ánh xạ. Dấu `'` đầu ô (chống công thức) được tự bỏ khi nhập. Không nhập lại file đơn vào chính site đã xuất (đơn sẽ bị tạo trùng). |
+| **S-Cart** (plugin Xuất dữ liệu) | *Hệ thống → Xuất dữ liệu*, bảng mã **UTF-8** | Cột tự khớp, không cần ghép. Nhập theo thứ tự danh mục → thương hiệu → nhà cung cấp → sản phẩm → khách → đơn, và chọn trạng thái đơn ở bước ánh xạ. Dấu `'` đầu ô (chống công thức) được tự bỏ khi nhập. Không nhập lại file đơn vào chính site đã xuất (đơn sẽ bị tạo trùng). |
 
 ## Giữ thứ hạng tìm kiếm
 Công cụ tìm kiếm biết sản phẩm của bạn qua **địa chỉ cũ** và hiển thị **tiêu đề, mô tả SEO** viết ở cửa hàng cũ. Data Import mang cả hai sang cho sản phẩm, danh mục và thương hiệu, để việc chuyển nhà không làm mất khách.
