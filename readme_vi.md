@@ -79,7 +79,7 @@ php artisan gp247:ext-install --type=plugin --key=DataImport
 - Cài xong, plugin được **bật sẵn**; kiểm tra như bước 2 của cách cài trên màn admin.
 - Lệnh tự kiểm tra điều kiện trong `gp247.json` (phiên bản core, gói `gp247/shop`). Thiếu gì, lệnh dừng và báo rõ.
 - Thư mục `app/GP247/Plugins/DataImport` đã có sẵn trên máy thì lệnh **cài tại chỗ**, không tải lại.
-- Chi tiết: [Hướng dẫn cài đặt Plugin & Template](https://github.com/gp247net/gp247-docs/blob/main/extension/install-extension_vi.md) · [Tra cứu lệnh](https://github.com/gp247net/gp247-docs/blob/main/cli/cli-extensions_vi.md).
+- Chi tiết: [Hướng dẫn cài đặt Plugin & Template](https://github.com/gp247-official/gp247-docs/blob/main/extension/install-extension_vi.md) · [Tra cứu lệnh](https://github.com/gp247-official/gp247-docs/blob/main/cli/cli-extensions_vi.md).
 
 ## Quy trình một đợt nhập
 Mục này đi qua tám bước của một đợt nhập trên màn **Nhập dữ liệu**, chia theo ba chặng ở [Nhìn nhanh](#nhìn-nhanh).

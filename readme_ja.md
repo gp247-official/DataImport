@@ -79,7 +79,7 @@ php artisan gp247:ext-install --type=plugin --key=DataImport
 - インストール後、プラグインは **有効化済み** です。管理画面でのインストールの手順 2 と同じように確認してください。
 - コマンドは `gp247.json` の条件（core のバージョン、`gp247/shop` パッケージ）を確認します。不足があれば停止し、何が足りないかを表示します。
 - `app/GP247/Plugins/DataImport` フォルダーがすでにサーバーにある場合、コマンドは再ダウンロードせず **その場でインストール** します。
-- 詳細：[プラグイン・テンプレートのインストールガイド](https://github.com/gp247net/gp247-docs/blob/main/extension/install-extension_ja.md) · [コマンドリファレンス](https://github.com/gp247net/gp247-docs/blob/main/cli/cli-extensions_ja.md)。
+- 詳細：[プラグイン・テンプレートのインストールガイド](https://github.com/gp247-official/gp247-docs/blob/main/extension/install-extension_ja.md) · [コマンドリファレンス](https://github.com/gp247-official/gp247-docs/blob/main/cli/cli-extensions_ja.md)。
 
 ## 実行の流れ
 このセクションでは、**データインポート** 画面での実行の 8 つの手順を、[ひと目でわかる](#ひと目でわかる) の 3 つの段階に分けて説明します。

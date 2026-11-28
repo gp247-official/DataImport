@@ -79,7 +79,7 @@ php artisan gp247:ext-install --type=plugin --key=DataImport
 - After installing, the plugin is **already enabled**; check it as in step 2 of the admin-screen installation.
 - The command checks the requirements of `gp247.json` (core version, the `gp247/shop` package). If something is missing, it stops and says what.
 - If the folder `app/GP247/Plugins/DataImport` is already on the server, the command **installs it in place** without downloading again.
-- Details: [Installing plugins & templates](https://github.com/gp247net/gp247-docs/blob/main/extension/install-extension.md) · [Command reference](https://github.com/gp247net/gp247-docs/blob/main/cli/cli-extensions.md).
+- Details: [Installing plugins & templates](https://github.com/gp247-official/gp247-docs/blob/main/extension/install-extension.md) · [Command reference](https://github.com/gp247-official/gp247-docs/blob/main/cli/cli-extensions.md).
 
 ## A run, step by step
 This section walks through the eight steps of a run on the **Data Import** screen, in the three stages of [At a glance](#at-a-glance).
